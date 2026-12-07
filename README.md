@@ -1,11 +1,19 @@
-> **CultureReset fork of [twentyhq/twenty](https://github.com/twentyhq/twenty).** The open alternative to Salesforce, designed for AI.
->
-> - **Why it is here:** Source reference for the Twenty CRM that NODE runs.
-> - **Does anything run from it:** No. NODE's CRMs run the official Twenty image, not a build of this fork.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/twentyhq/twenty).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[twentyhq/twenty](https://github.com/twentyhq/twenty)** (default branch `main`). Upstream describes itself as: The open alternative to Salesforce, designed for AI.
+
+- **Why it is here:** Source reference for the Twenty CRM that NODE runs.
+- **Does anything run from it:** No. NODE's CRMs run the official Twenty image, not a build of this fork.
+- **Sync state:** This copy branched from upstream commit `f62ff4d` (2026-08-28). Upstream `main` now has 5071 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** see upstream; this fork does not change it. For updates and issues, use [upstream](https://github.com/twentyhq/twenty).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `4be106a` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
